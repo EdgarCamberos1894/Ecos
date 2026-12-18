@@ -54,8 +54,8 @@ Antes de desplegar, configura las variables de `backend/.env.example` y `fronten
 
 ## Enlaces utiles
 
-- [Sitio Web](https://ecos.cambers.lat)
-- [API Docs (Swagger)](https://api.ecos.cambers.lat/swagger-ui/index.html)
+- [Sitio Web](https://ecos.cambers.cv)
+- [API Docs (Swagger)](https://api.ecos.cambers.cv/swagger-ui/index.html)
 
 ## Colaboradores
 
